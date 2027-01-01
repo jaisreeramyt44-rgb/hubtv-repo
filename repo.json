@@ -1,0 +1,8 @@
+{
+  "name": "My Hall TV Repo",
+  "description": "Personal streaming sites for hubtv",
+  "manifestVersion": 1,
+  "providers": [
+    "https://raw.githubusercontent.com/jaisreeramyt44-rgb/hubtv-repo/refs/heads/main/providers/flixer.json"
+  ]
+}
