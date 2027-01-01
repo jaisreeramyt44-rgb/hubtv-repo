@@ -1,0 +1,13 @@
+{
+  "name": "Flixer",
+  "baseUrl": "https://flixer.gd/",
+  "mode": "WEBVIEW_SNIFFER",
+  "version": 1,
+  "iconUrl": "",
+  "searchUrlTemplate": "https://flixer.gd/search?q={query}",
+  "itemSelector": "",
+  "titleSelector": "",
+  "posterSelector": "",
+  "castSelector": "",
+  "streamSelector": ""
+}
